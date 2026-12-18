@@ -9,3 +9,5 @@ I study Computer and Informatics Engineering at **Politeknik Negeri Bandung**. I
 - I write Blender scripts to generate scenes and automate UV unwrapping.
 
 I also work with C#, Unity, Python, and Roblox Studio.
+
+![Snake moving through my GitHub contribution graph](https://raw.githubusercontent.com/Dyooooou/Dyooooou/output/github-snake.svg)
