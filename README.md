@@ -10,4 +10,4 @@ I study Computer and Informatics Engineering at **Politeknik Negeri Bandung**. I
 
 I also work with C#, Unity, Python, and Roblox Studio.
 
-![Snake moving through my GitHub contribution graph](https://raw.githubusercontent.com/Dyooooou/Dyooooou/output/github-snake.svg)
+![Snake moving through my GitHub contribution graph](https://raw.githubusercontent.com/Dyooooou/Dyooooou/refs/heads/output/github-snake.svg)
